@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m rocket_delta_v "{"isp_s":300,"mass_initial_kg":1000,"mass_final_kg":500}"
+py -m rocket_delta_v '{"isp_s":300,"mass_initial_kg":1000,"mass_final_kg":500}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
