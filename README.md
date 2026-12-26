@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 This is the ideal mass-ratio equation. It does not include gravity losses, drag, staging details, finite burn effects, or engine performance variation; it is a calculation aid, not a vehicle performance prediction.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
